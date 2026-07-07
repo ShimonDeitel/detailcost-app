@@ -1,0 +1,27 @@
+{
+  "identifier" : "DetailcostConfig",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "$4.99",
+      "familyShareable" : false,
+      "internalID" : "detailcost_pro_internal",
+      "localizations" : [
+        {
+          "description" : "Unlock Annual detailing spend and service-type comparison",
+          "displayName" : "Detailcost Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "detailcost_pro",
+      "referenceName" : "Detailcost Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {},
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
